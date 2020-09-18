@@ -61,4 +61,3 @@ By using the app, origin company for hot water and gas. They will give a report 
 
 
 
-[3 more interviewees](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/interview.docx)
