@@ -58,3 +58,7 @@ No, I never.
 Of course, the money I pay for water. But as I use water for basic need I don’t think I use water on purpose, so I don’t think I need to do anything else. 
 ✓ How do you monitor your water use? 
 By using the app, origin company for hot water and gas. They will give a report of the usage and price every time billing. As cold-water money will be transferred to the property management account, I can search the commonwealth bank for the transfer record with the hashtag water. 
+
+
+
+[3 more interviewees](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/interview.docx)
