@@ -1,6 +1,6 @@
 ## Welcome to the TeamFishers wiki!
 
-please go to the sidebar for a more complete documentation of our work and smooth navigation for readability
+Please go to the sidebar for more complete documentation of our work and smooth navigation for readability
 
 ## Team Fishers!
 
@@ -12,6 +12,5 @@ Ziting Ma
 
 Shun Li
 
-## biubiubiu
 
 
