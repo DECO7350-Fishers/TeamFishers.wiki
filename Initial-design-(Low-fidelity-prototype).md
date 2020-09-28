@@ -1,1 +1,7 @@
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/tLRyNL5"  ><a href="//imgur.com/a/tLRyNL5"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Homepage](https://imgur.com/WghkZZ2)
+
+![Sections](https://imgur.com/up7EQp5)
+
+![Tips](https://imgur.com/YdAPztB)
+
+![Ranking](https://imgur.com/6GqfijN)
