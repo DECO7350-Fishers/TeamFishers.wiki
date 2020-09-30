@@ -5,7 +5,7 @@
 
 ###   Overview
 * Team Charter
-* Desing Process Overview
+* [Design Process Overview](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Design-Process-Overview)
 ***
 
 
