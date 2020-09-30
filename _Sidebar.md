@@ -10,8 +10,8 @@
 
 
 ### Sprint 1
-* Refine a proposal for our domain.
-* Perform interviews among locals and share-house residents, online surveys.
+* Interviews
+* Low Fidelity Prototype
 
 ***
 
