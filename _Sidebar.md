@@ -1,4 +1,4 @@
-### [HOME](https://github.com/DECO7350-Fishers/TeamFishers/wiki)
+### [Home](https://github.com/DECO7350-Fishers/TeamFishers/wiki)
 ### [Concept Proposal](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Concept-Proposal)
 
 ***
