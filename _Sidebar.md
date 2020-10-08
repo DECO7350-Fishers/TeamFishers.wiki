@@ -11,7 +11,7 @@
 
 ### Sprint 1
 * Interviews
-* Low Fidelity Prototype
+* [Low Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Low-fidelity-prototype)
 
 ***
 
