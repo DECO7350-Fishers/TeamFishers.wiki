@@ -17,7 +17,7 @@
 
 ### Sprint 2
 * Regular meetings on Monday and Friday.
-* Analyse collected data and generate design concepts.
+* Analyse collected data and refine design concepts.
 
 ***
 
