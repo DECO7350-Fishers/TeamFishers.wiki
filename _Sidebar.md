@@ -16,15 +16,14 @@
 ***
 
 ### Sprint 2
-* Regular meetings on Monday and Friday.
-* Analyse collected data and refine design concepts.
+* [User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Interview-Findings)
+* [Medium Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Low-fidelity-prototype)
 
 ***
 
 ### Sprint 3
-* Take regular meetings on Monday and Friday.
-* Make low fidelity prototype and evaluation with the target audience.
-* Use feedback to enhance the prototype.
-* User evaluation method: Walkthrough and follow-up interviews.
+* [User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Interview-Findings)
+* [High Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Low-fidelity-prototype)
+
 
 ***
