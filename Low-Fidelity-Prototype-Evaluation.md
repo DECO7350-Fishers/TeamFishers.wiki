@@ -4,12 +4,12 @@ The participants provided feedback and advice for our prototype.
 
 • The icon of setting is overlapping.
 
-Duplicate sidebar and card sections on the main page.
+• Duplicate sidebar and card sections on the main page.
 
-The description of why using the specific colors shows water consumption. 
+• The description of why using the specific colors shows water consumption. 
 
-The function showing water consumption of facilities should be added.
+• The function showing water consumption of facilities should be added.
 
-Connection between water consumption and tips
+• Connection between water consumption and tips
 
-Considering the special situation of water usage.
+• Considering the special situation of water usage.
