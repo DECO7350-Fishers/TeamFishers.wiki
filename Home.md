@@ -14,7 +14,7 @@ Shun Li
 
 ### Outline
 
-Conference poster & Promotional Material: link to this up front so we see it first;
+* Conference poster & Promotional Material: link to this up front so we see it first;
 * Link to the prototype, and instructions for how to deploy and use it, including any
 login credentials
 * Summary: what is the problem/opportunity space and how did you address it?
