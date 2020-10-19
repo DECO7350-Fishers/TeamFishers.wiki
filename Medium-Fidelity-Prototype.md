@@ -8,7 +8,17 @@ There are four main parts of the dashboard: the top-left part represents the rea
 
 2. Rooms
 
+![](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/medium/Smart%20Water%20%E2%80%93%205.png)
 
+The sidebar has listed all the water devices within the house like the sink, shower, and washing machine in the bathroom. 
+
+![](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/medium/Smart%20Water%20%E2%80%93%204.png)
+
+When I select sink 2,  the pie chart will show how much water people used through this sink last week. The bar chart displays the daily water usage last week. The line chart used to display the hourly water usage in this bathroom.
+
+![](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/medium/Smart%20Water%20%E2%80%93%203.png)
+
+When I select shower and sink1 it will also represent the specific water consumption of them. At the same time, the pie chart will display different colors.
 
 3. Tips
 
