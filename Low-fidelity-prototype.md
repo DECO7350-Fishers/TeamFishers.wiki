@@ -2,6 +2,8 @@
 
 Our domain aims to make household water-saving more efficient. In the concept proposal, we came up with an initial concept, then we did a set of research including interviews and academic studies. Based on the research, we finalized the design opportunity and start to develop our first prototype.
 
+The concept is to design a digital pad that can be installed on the wall. It can visualise detailed water consumptions.  People can clearly see water usage in different areas of their home (like bathroom, kitchen, garden, etc.).  By visualizing the water consumption of different spaces, people can have a perception of where the most water is used. The system can also provide historical water consumptions for people to self-comparison. They can either check the average water consumption with the community.
+
 The prototype provides users with the self and social comparison of water use. Residents have the consciousness of saving water but lack of abundant water saving skills. Therefore, providing personalised water-saving tips for different homes is another design opportunity.
 
 
