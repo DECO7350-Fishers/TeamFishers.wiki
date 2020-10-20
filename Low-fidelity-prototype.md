@@ -6,7 +6,6 @@ The prototype provides users with the self and social comparison of water use. R
 
 
 
-
 ### Paper Prototype
 
 
