@@ -1,4 +1,5 @@
  
+### Background Research
 ### Interview questions
 * How much money do you spend on water quarterly?
 * How do you monitor your water use?
@@ -17,7 +18,7 @@
 
 #### Affinity Diagrams
 
-analyse topics and generated
+Analyse topics and generated
 
 8 out of 9 interviewees do not mind sharing their water consumptions but better to be anonymous.
 
