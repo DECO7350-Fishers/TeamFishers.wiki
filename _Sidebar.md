@@ -10,7 +10,7 @@
 
 
 ### Sprint 1
-* [Interviews](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Interviews-or-academic-studies)
+* [Research](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Interviews-or-academic-studies)
 * [Low Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Low-fidelity-prototype)
 * [Stand-up 1 summary](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Stand-up-1-summary)
 
