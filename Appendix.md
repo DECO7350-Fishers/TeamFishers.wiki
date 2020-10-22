@@ -5,7 +5,9 @@ Interviewee 1:
 
 Not sure because she live in student housing, so water fee is included in the rent.
   
-✓ Have you ever paid attention to your roommates’ water usage?   She seldom pay attention to the water running. 
+✓ Have you ever paid attention to your roommates’ water usage?   
+
+She seldom pay attention to the water running. 
 
 ✓ At what time did you think your roommates were wasting too much water?  
 
