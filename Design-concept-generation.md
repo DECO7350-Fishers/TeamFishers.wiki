@@ -1,3 +1,5 @@
+## Affinity diagram
+
 ## Scenarios
 
 ### International students
@@ -33,6 +35,8 @@ Reflection: HE finished having a shower and checked the water usage via the pane
 
 Encounter: Alex and his family always hold parties in their garden on weekends. They think it is a good way to have a rest by having a BBQ or celebration. They also watch football games at the party. However, Alex and his friends often consume a large amount of water and he’s water bills are very high, so he wants to use this system, which can help him save water.
 
-Interactions: He set a target water consumption for the party in advance, and then prepare all the things for the party, when they cook a meal in the kitchen, the faucet connected to the system will tell them how much water is left and how much water is recommended to be used (到某个活动为止，party还剩下多少水可以使用；打扫卫生需要xxx水量，做饭需要xxx水量). 
+Interactions: He set a target water consumption for the party in advance, and then prepare all the things for the party, when they cook a meal in the kitchen, the faucet connected to the system will tell them how much water is left and how much water is recommended to be used. 
 
 Reflection: Following the order of the system, Alex and his friends use less water to cook dinner and wash the dishes, they also consume a limited amount of water to clean the garden. Finally, they achieve the target and get rewards from the system.
+
+## Conceptual Model
