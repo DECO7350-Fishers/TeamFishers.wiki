@@ -9,7 +9,7 @@ Findings
 2. The development of people's habits and routines such as perceptions of consumption and hygiene lead to the evermore common practice of daily showering and laundering.
 3. Water-related actions present no particular personal-significance, people often opt for the most convenient solution in terms of time and ease, rather than the best solution regarding performance or environmental consequences.
 4. Due to the improvement of living standards and existing water-saving technology, people often use water unconsciously and their excessive reliance on technologies leads to a rebound in water usage.
-5. Social, psychological and technological aspects also influence domestic water use.
+5. Changing people's perception on social and psychological aspect may have impact on nondiscretionary water consumption, which is a minimum level of water consumption not dependent on prices or income. 
 6. In a research in England, over 63% of residents expected gaining advice from water companies or related professional organizations on how to save water. 
 
 ### Interview questions
