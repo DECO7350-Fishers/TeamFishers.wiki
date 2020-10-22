@@ -31,11 +31,6 @@ Findings
 
 ### Analysis & Findings
 
-
-#### Affinity Diagrams
-
-Analyse topics and generated
-
 1. 8 out of 9 interviewees do not mind sharing their water consumptions but better to be anonymous.
 
 2. All interviewees have the awareness of saving water like shorten shower time, but they do not know so many ways for saving water. 
@@ -46,6 +41,7 @@ Analyse topics and generated
 
 5. People who lived in share-house(such as students) are interested in seeing the amount of water used since it can help them split the bills.
 
+#### Affinity Diagrams
 
 ### Established requirements
 
