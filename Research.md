@@ -36,13 +36,15 @@ Findings
 
 Analyse topics and generated
 
-8 out of 9 interviewees do not mind sharing their water consumptions but better to be anonymous.
+1. 8 out of 9 interviewees do not mind sharing their water consumptions but better to be anonymous.
 
-All interviewees have the awareness of saving water like shorten shower time, but they do not know many water-saving tips. 
+2. All interviewees have the awareness of saving water like shorten shower time, but they do not know so many ways for saving water. 
 
-All interviewees reflect that they consume most of the water on bathing and showering. 
+3. All interviewees reflect that they consume most of the water on bathing and showering. 
 
-All interviewees think that they can only perceive their water consumption by water bills.
+4. All interviewees think that they can only perceive their water consumption by water bills.
+
+5. People who lived in share-house(such as students) are interested in seeing the amount of water used since it can help them split the bills.
 
 
 ### Established requirements
