@@ -6,13 +6,21 @@ By reading the literature on water use, we have summarized the relationship betw
 Findings
 
 1. Most people regard water as a tool for completing certain activities such as washing dishes and taking a shower, which makes them unable to distinguish which part of the consumption produces waste.
+
 2. The development of people's habits and routines such as perceptions of consumption and hygiene lead to the evermore common practice of daily showering and laundering.
+
 3. Water-related actions present no particular personal-significance, people often opt for the most convenient solution in terms of time and ease, rather than the best solution regarding performance or environmental consequences.
+
 4. Due to the improvement of living standards and existing water-saving technology, people often use water unconsciously and their excessive reliance on technologies leads to a rebound in water usage.
+
 5. Changing people's living habit and perception on social and psychological aspect may have impact on nondiscretionary water consumption, which is a minimum level of water consumption not dependent on prices or income. 
+
 6. In a research in England, over 63% of residents expected gaining advice from water companies or related professional organizations on how to save water. 
+
 7. For the control of nondiscretionary water consumption, increasing the water price and setting a reward mechanism has received visible effects in some places.
+
 8. Research provide strong evidence that single resident and financially stretched households have a bigger potential to conserve water than wealthier and larger households do.
+
 9. An existing application shows that the gamification paradigm and different incentives (virtual, physical, and social) that used to increase competition among users can effectively reduce water consumption.
 
 
@@ -39,9 +47,9 @@ Findings
 
 4. All interviewees think that they can only perceive their water consumption by water bills.
 
-5. People who lived in share-house(such as students) are interested in seeing the amount of water used since it can help them split the bills.
+5. Interviewees who lived in share-house(such as students) are interested in seeing the amount of water used since it can help them split the bills.
 
-#### Affinity Diagrams
+6. Most interviewees have no idea of how much water they are using and they only notice it when the water bill was high.
 
 ### Established requirements
 
