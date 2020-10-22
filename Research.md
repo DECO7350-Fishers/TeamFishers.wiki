@@ -1,7 +1,9 @@
  
 ### Literature studies
 
-findings
+By reading the literature on water use, we have summarized the relationship between household water consumption and social development, behavior, habits, etc.
+
+Findings
 
 
 ### Interview questions
