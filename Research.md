@@ -51,6 +51,8 @@ Findings
 
 6. Most interviewees have no idea of how much water they are using and they only notice it when the water bill was high.
 
+7. Except for total bills, 6/8 interviewees mentioned the inability to see real-time water usage and water bill change is also an obstacle for them to be aware of saving water.
+
 ### Established requirements
 
 生成用户需求
