@@ -5,7 +5,8 @@ By reading the literature on water use, we have summarized the relationship betw
 
 Findings
 
-
+1. Most people regard water as a tool for completing certain activities such as washing dishes and taking a shower, which makes them unable to distinguish which part of the consumption produces waste.
+2. 
 ### Interview questions
 * How much money do you spend on water quarterly?
 * How do you monitor your water use?
