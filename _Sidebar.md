@@ -28,8 +28,8 @@
 * [User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Interview-Findings)
 * High Fidelity Prototype
 
+***
 
 ### Prototype demonstrations & Presentations
 
 ***
-
