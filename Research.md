@@ -57,10 +57,13 @@ Findings
 
 ![Low-Flow Faucet](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/low%20flow%20faucet.png)
 * Low-Flow Faucets: can reduce average water flow, but people's reliance on it is continually increasing, leading to the unconscious water overuse.
+
 ![Shower timer](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/shower%20timer.png)
 * Shower timer: people who have awareness of saving water like to install the device, but it's still not popular since people don't sensitive about how much time they spend on shower.
+
 ![Leak detector](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/leak%20detector.png)
 * Leak Detectors: this device can effectively avoid some unnecessary water consumption, but its function is too limited to control the water usage in the whole family.
+
 ![Smart meter](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/smart%20meter.png)
 * Smart meter: this facility can provide strong evidence about how much water used in a certain time(week/month/year), but it is usually set up where people cannot easily see it.
 
