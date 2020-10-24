@@ -53,8 +53,5 @@ Findings
 
 7. Except for total bills, 6/9 interviewees mentioned the inability to see real-time water usage and water bill change is also an obstacle for them to be aware of saving water.
 
-### Established requirements
-
-生成用户需求
 
 
