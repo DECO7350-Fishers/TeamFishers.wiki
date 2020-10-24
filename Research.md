@@ -53,5 +53,12 @@ Findings
 
 7. Except for total bills, 6/9 interviewees mentioned the inability to see real-time water usage and water bill change is also an obstacle for them to be aware of saving water.
 
+### Existing Technology
+
+* Low-Flow Faucets: can reduce average water flow, but people's reliance on it is continually increasing, leading to the unconscious water overuse.
+* Shower timer: people who have awareness of saving water like to install the device, but it's still not popular since people don't sensitive about how much time they spend on shower.
+* Leak Detectors: this device can effectively avoid some unnecessary water consumption, but its function is too limited to control the water usage in the whole family.
+* Smart meter: this facility can provide strong evidence about how much water used in a certain time(week/month/year), but it is usually set up where people cannot easily see it.
+
 
 
