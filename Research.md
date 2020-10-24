@@ -55,7 +55,7 @@ Findings
 
 ### Existing Technology
 
-![Homepage](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/low%20fidelity%20prototype/homepage.jpg)
+![Low-Flow Faucet](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/low%20flow%20faucet.png)
 * Low-Flow Faucets: can reduce average water flow, but people's reliance on it is continually increasing, leading to the unconscious water overuse.
 * Shower timer: people who have awareness of saving water like to install the device, but it's still not popular since people don't sensitive about how much time they spend on shower.
 * Leak Detectors: this device can effectively avoid some unnecessary water consumption, but its function is too limited to control the water usage in the whole family.
