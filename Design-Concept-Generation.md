@@ -38,3 +38,11 @@ Interactions: He set a target water consumption for the party in advance, and th
 Reflection: Following the order of the system, Alex and his friends use less water to cook dinner and wash the dishes, they also consume a limited amount of water to clean the garden. Finally, they achieve the target and get rewards from the system.
 
 ## Conceptual Model
+
+According to background research and interviews, we found that the lack of specific knowledge of water consumption and insensitivity to water charges are the fundamental reasons why users cannot have sustainable water-saving habits. Therefore, we need to develop a system that can provide real-time water consumption and costs, and the visualization of system data is our focus.
+
+This system is presented at home in the form of a screen embedded in the kitchen walls or living room to disclose water usage information. Each family member can share the system's water information, which forms a kind of sociality.
+
+In the interview, we found that the lack of knowledge about water-saving is also a reason for the low water-saving efficiency. Therefore, while highlighting water use visualization, we also actively push some water-saving tips for users to further improve water-saving efficiency.
+
+Finally, we intend to use rankings to increase competition and interaction among families in the community for sociality. According to the feedback of the interview, users do not mind ranking with other families but do not want to disclose their detailed personal information because this may violate their privacy. Therefore, we intend to set up a ranking mechanism that conceals water usage information and actively recommends that users with the top rankings push their water-saving experience through voice input.
