@@ -1,5 +1,3 @@
-## Affinity diagram
-
 ## Scenarios
 
 ### International students
