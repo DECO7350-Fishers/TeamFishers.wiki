@@ -8,27 +8,27 @@
 
 ### Team Duties and Roles
 
-Team leader
+#### Team leader
 
 * Ensuring all team members be on the right track.
 * Leads and advises the team throughout the project sprints as well as guiding the team when there are conflicts and challenges.
 * Monitor the delivery of new developments including researches, design concept refinement, prototype development and interface design.
 * Also be responsible for planning an agenda and directing the smooth flow of the meeting.
 
-UI Designer: graphics
+#### UI Designer: graphics
 
 *  Determine the overall style and color of the system.
 * Communicating with team members to design the prototype.
 * Illustrating design ideas by writing scenarios, drawing drafts or wireframes.
 * Designing graphics user interface elements such as side bar (navigation bar), tab with icons.
 
-UI Designer: Functions
+#### UI Designer: Functions
 
 * Determine the functions and characteristics of the system according to the design concept
 * Communicating with team members to enrich the prototype.
 * Illustrating the connections and logic between features to highlight the social and mobile of the system.
 
-UX Designer
+#### UX Designer
 
 * List evaluation protocols according to the features of each prototype.
 * Determine reasonable evaluation methods for each prototype.
