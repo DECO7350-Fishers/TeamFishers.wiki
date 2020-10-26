@@ -20,7 +20,13 @@ When I select sink 2,  the pie chart will show how much water people used throug
 
 When I select shower and sink1 it will also represent the specific water consumption of them. At the same time, the pie chart will display different colors.
 
+![](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/medium/Smart%20Water%20%E2%80%93%201.png)
+
+This page shows the situation that the user has selected all the devices in bathroom 2.
+
 3. Tips
+
+
 
 4. Rankings
 
