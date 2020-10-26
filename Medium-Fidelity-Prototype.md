@@ -26,7 +26,13 @@ This page shows the situation that the user has selected all the devices in bath
 
 3. Tips
 
+![](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/medium/Smart%20Water%20%E2%80%93%202.png)
 
+The chatbot will lead users to choose the specific tips they need.
+
+![](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/medium/Smart%20Water%20%E2%80%93%206.png)
+
+When other users asked tips and clicked the "Ask for Tips" button on the Ranking page, those families will receive this message on their Tips page.
 
 4. Rankings
 
