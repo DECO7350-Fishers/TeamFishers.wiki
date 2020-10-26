@@ -67,7 +67,9 @@ Based on the user requirements and the conceptual model generated accordingly, w
 ***
 # Medium Fidelity Prototype
 [Medium Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Medium-Fidelity-Prototype)
+
 [Medium Fidelity Prototype Evaluation](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Medium-Fidelity-Prototype-Evaluation)
 
 ***
-# [High Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/High-Fidelity-Prototype)
+# High Fidelity Prototype 
+[High Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/High-Fidelity-Prototype)
