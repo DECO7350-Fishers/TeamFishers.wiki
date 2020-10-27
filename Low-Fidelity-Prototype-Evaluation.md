@@ -2,6 +2,9 @@
 
 ### Images of physical evidence, such as photographs of users
 
+
+拍两张用户测试的图放上去
+
 ### Analysis of evaluation data
 
 
