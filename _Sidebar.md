@@ -18,14 +18,14 @@
 ***
 
 ### Sprint 2
-* [Medium fidelity Prototype - User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Low-Fidelity-Prototype-Evaluation)
+* [Low Fidelity Prototype - User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Low-Fidelity-Prototype-Evaluation)
 * [Medium Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Medium-Fidelity-Prototype)
 * [Stand-up 2 summary](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Stand-up-2-summary)
 
 ***
 
 ### Sprint 3
-* [User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Interview-Findings)
+* [Medium fidelity Prototype - User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Interview-Findings)
 * High Fidelity Prototype
 
 ***
