@@ -12,6 +12,8 @@ Ziting Ma
 
 Shun Li
 
+![Team](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/IMG_20201021_173844.jpg)
+
 
 ## Conference poster
 ![Poster](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/Poster%207350.png)
