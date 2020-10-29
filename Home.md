@@ -14,6 +14,7 @@ Shun Li
 
 
 ## Conference poster
+![Poster](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/Poster%207350.pdf)
 
 ## Prototype link: 
 You can use the interactive prototype without problem in terms of the functions stated below.
