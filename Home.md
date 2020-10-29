@@ -14,6 +14,14 @@ Shun Li
 
 ### Outline
 
+#### Conference poster
+
+#### Prototype link: 
+You can use the interactive prototype without problem in terms of the functions stated below.
+
+Interfaces:
+Functions:
+
 * Conference poster & Promotional Material: link to this up front so we see it first;
 * Link to the prototype, and instructions for how to deploy and use it, including any
 login credentials
