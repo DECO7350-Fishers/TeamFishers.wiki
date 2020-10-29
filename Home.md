@@ -32,6 +32,7 @@ You can use the interactive prototype without problem in terms of the functions 
 ### Design Solution
 
 ## Design Process
+![Sidebar](https://github.com/DECO7350-Fishers/TeamFishers/wiki/_Sidebar)
 
 ### Social and mobile theory
 
