@@ -31,10 +31,34 @@ You can use the interactive prototype without problem in terms of the functions 
 
 ### Design Concept
 
+
 ### Design Solution
 
 ## Design Process
-![Sidebar](https://github.com/DECO7350-Fishers/TeamFishers/wiki/_Sidebar)
+
+
+#### Sprint 1
+* [Research](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Research)
+* [Design Concept Generation](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Design-concept-generation)
+* [Low Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Low-fidelity-prototype)
+* [Stand-up 1 summary](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Stand-up-1-summary)
+
+
+#### Sprint 2
+* [Low Fidelity Prototype - User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Low-Fidelity-Prototype-Evaluation)
+* [Medium Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Medium-Fidelity-Prototype)
+* [Stand-up 2 summary](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Stand-up-2-summary)
+
+
+#### Sprint 3
+* [Medium fidelity Prototype - User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Interview-Findings)
+* High Fidelity Prototype
+
+
+#### Prototype demonstrations & Presentations
+
+***
+
 
 ### Social and mobile theory
 
