@@ -13,26 +13,26 @@ Ziting Ma
 Shun Li
 
 
-### Conference poster
+## Conference poster
 
-### Prototype link: 
+## Prototype link: 
 You can use the interactive prototype without problem in terms of the functions stated below.
 
-### Interfaces
+## Interfaces
 
-### Functions
+## Functions
 
-### Summary
+## Summary
 
-#### Problem Space
+### Problem Space
 
-#### Design Concept
+### Design Concept
 
-#### Design Solution
+### Design Solution
 
-### Design Process
+## Design Process
 
-#### Social and mobile theory
+### Social and mobile theory
 
 
 
