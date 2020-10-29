@@ -1,4 +1,4 @@
-## Welcome to the TeamFishers wiki!
+## Welcome to the Team Fishers wiki!
 
 Please go to the sidebar for more complete documentation of our work and smooth navigation for readability
 
