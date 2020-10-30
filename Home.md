@@ -26,8 +26,28 @@ Shun Li
 You can use the interactive prototype without problem in terms of the functions stated below.
 
 ## Interfaces
+![Home](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/Home.jpg)
+![Rooms](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/Smart%20Water%20%E2%80%93%204.jpg)
+![Target Setting](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/Setting.jpg)
+![Tips](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/Tips-3.jpg)
+![Ranking](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/ranking.jpg)
+![Party Time](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/Party%20%E2%80%93%201.jpg)
 
 ## Functions
+### Highlighting Bills
+We provided several ways to present the bills for users. On the Dashboard, there are three ways to check the bills: User information section for the total bill. Bills for each room. The variation tendency in week/month. After user set the Target, a warning will pop-up when the consumption greater than the target.
+
+### Monthly Water Consumption Visualization
+The color circle visualized the monthly water usage in each room. At the same time, the details of usage of facilities are provided in the Rooms section 
+visualizing by charts.
+
+### Collecting Water Saving Tips
+This function enhance the communication between users. Chatbot can guide users to find specific tips, and input original water saving tips. All the tips 
+are sorted by family size and shared automatically for making sure users can get suitable tips.
+
+### Novel Function - Party Mode
+This mode can be turned on from Settings section, and also can be turned off at any time. The water usage is set already by users and will be included in total consumption after conversion.
+
 
 ## Summary
 
