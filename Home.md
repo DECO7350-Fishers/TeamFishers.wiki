@@ -71,8 +71,11 @@ Finally, we intend to use rankings to increase competition and interaction among
 
 ### Design Solution
 1.We developed a system that can provide real-time water consumption and costs, and the visualization of system data is our focus.
+
 2.This system is presented at home in the form of a screen embedded in the kitchen walls or living room to disclose water usage information. Each family member can share the system's water information, which forms a kind of sociality
+
 3.While highlighting water use visualization, we also actively push some water-saving tips for users to further improve water-saving efficiency.
+
 4.Finally, we intend to use rankings to increase competition and interaction among families in the community for sociality.We set up a ranking mechanism that conceals water usage information and actively recommends that users with the top rankings push their water-saving experience through voice input.
 
 ## Design Process
