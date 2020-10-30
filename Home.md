@@ -69,6 +69,16 @@ In the interview, we found that the lack of knowledge about water-saving is also
 
 Finally, we intend to use rankings to increase competition and interaction among families in the community for sociality. According to the feedback of the interview, users do not mind ranking with other families but do not want to disclose their detailed personal information because this may violate their privacy. Therefore, we intend to set up a ranking mechanism that conceals water usage information and actively recommends that users with the top rankings push their water-saving experience through voice input.
 
+### Social and mobile theory
+
+#### Visual design
+
+Since our system adopts a distinctive visual presentation method, the system fully includes artifact visual design elements: aesthetic, functional, and symbolic dimensions. Users can feel the visual and psychological impact from the real-time changes of processing bar and numbers, thereby changing the way and consciousness of water use. This visualization reflects the functional and symbolic qualities mediate the relationships between aesthetic quality and intention to use in visual design.
+
+#### Social interaction
+
+We use fun and appropriate metaphors (ranking and chatbox) to enhance the vividness of competition and communication among users. Our water-saving system allows users to share water-saving experiences with each other to expand the audience of water-saving activities and increase the system’s activity in the family. The ranking reflects the contrast and competition contained in most social media without infringing on user privacy, making water-saving a virtuous circle.
+
 ### Design Solution
 1.We developed a system that can provide real-time water consumption and costs, and the visualization of system data is our focus.
 
@@ -102,9 +112,6 @@ Finally, we intend to use rankings to increase competition and interaction among
 #### Prototype demonstrations & Presentations
 
 ***
-
-
-### Social and mobile theory
 
 
 
