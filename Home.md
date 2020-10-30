@@ -96,7 +96,7 @@ Finally, we intend to use rankings to increase competition and interaction among
 
 #### Sprint 3
 * [Medium fidelity Prototype - User testing](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Interview-Findings)
-* High Fidelity Prototype
+* [High Fidelity Prototype](https://xd.adobe.com/view/af7c1328-f30d-44a9-b9db-7995c08dfbf9-fa2f/)
 
 
 #### Prototype demonstrations & Presentations
