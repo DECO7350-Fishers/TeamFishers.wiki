@@ -10,27 +10,30 @@ Tasks:
 4. Go to tips.
 5. Set the target for each room.
 6. Turn on, then, turn off the Party mode.
-* 
+
+* ![](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/Picture1.png)
 ***
 
 
 ### Analysis
 
-The participants provided feedback and advice for our prototype.
+The participants provided feedback for our prototype, and problem in the design.
 
-•  There should be a function that shows detail of water bills.
+!  The whole design should focus on visualizing the water bills, which is user concerned about.
 
-•  The icon of setting is overlapping.
+•  If the important information wants to be highlighted, the animation should be added.
 
-•  Duplicate sidebar and card sections on the main page.
+•  The target for rooms and total should be shown on the dashboard in a direct way.
 
-•  The description of why using specific colours shows water consumption. 
+•  All the icons in the prototype should consistent. They should have the same border and style.
 
-•  The function showing water consumption of facilities should be added.
+•  The target setting should use a easier way because the sliders can not show the specific number. 
 
-•  Connection between water consumption and tips
+•  The sidebar on Rooms page is quite confusing. The action of operate it should be easy and clear.
 
-•  Considering the special situation of water usage.
+•  For the ranking section, the user's privacy should be concerned, which means the number of water usage should be hiden.
+
+•  All the charts in the system should show the data in the same period, not some for week, but some for month.
 
 
-#### Based on users' feedback, we made some changes and designed our [medium fidelity prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Medium-Fidelity-Prototype).
+#### Based on the insights from user testing, we improved our prototype and designed this [medium fidelity prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Medium-Fidelity-Prototype).
