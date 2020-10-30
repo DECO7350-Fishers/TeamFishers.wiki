@@ -27,13 +27,13 @@ The participants provided feedback for our prototype, and problem in the design.
 
 •  All the icons in the prototype should consistent. They should have the same border and style.
 
-•  The target setting should use a easier way because the sliders can not show the specific number. 
+•  The target setting should use an easier way because the sliders can not show the specific number. 
 
-•  The sidebar on Rooms page is quite confusing. The action of operate it should be easy and clear.
+•  The sidebar on the Rooms page is quite confusing. The action to operate it should be easy and clear.
 
-•  For the ranking section, the user's privacy should be concerned, which means the number of water usage should be hiden.
+•  For the ranking section, the user's privacy should be concerned, which means the number of water usage should be hidden.
 
-•  All the charts in the system should show the data in the same period, not some for week, but some for month.
+•  All the charts in the system should show the data in the same period, not some for weeks, but some for months.
 
 
-#### Based on the insights from user testing, we improved our prototype and designed this [medium fidelity prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/Medium-Fidelity-Prototype).
+#### Based on the insights from user testing, we improved our prototype and designed this [high fidelity prototype](https://xd.adobe.com/view/af7c1328-f30d-44a9-b9db-7995c08dfbf9-fa2f/).
