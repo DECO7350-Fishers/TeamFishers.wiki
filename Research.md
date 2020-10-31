@@ -68,4 +68,12 @@ Findings
 * Smart meter: this facility can provide strong evidence about how much water used in a certain time(week/month/year), but it is usually set up where people cannot easily see it.
 
 
+## References
 
+1. "What Is Water Conservation?", Constellation.com, 2020. [Online]. Available: https://www.constellation.com/energy-101/water-conservation-tips0.html. 
+2. M. A. Garcia‐Valiñas, W. Athukorala, C. Wilson, B. Torgler, and R. Gifford, “Nondiscretionary residential water use: the impact of habits and water-efficient technologies,” Australian Journal of Agricultural and Resource Economics, vol. 58, no. 2, pp. 185–204, 2014, doi: 10.1111/1467-8489.12030.
+3. G. Elizondo and V. Lofthouse, "Towards a sustainable use of water at home: understanding how much, where and why?", Journal of Sustainable Development, vol. 3, no. 1, 2010. Available: 10.5539/jsd.v3n1p3.
+4. J. Froehlich et al., "The design and evaluation of prototype eco-feedback displays for fixture-level water usage data", Proceedings of the 2012 ACM annual conference on Human Factors in Computing Systems - CHI '12, 2012. Available: 10.1145/2207676.2208397.
+5. C. Beal, R. Stewart and K. Fielding, "A novel mixed method smart metering approach to reconciling differences between perceived and actual residential end use water consumption", Journal of Cleaner Production, vol. 60, pp. 116-128, 2013. Available: 10.1016/j.jclepro.2011.09.007.
+6. A. Liu, D. Giurco and P. Mukheibir, "Motivating metrics for household water-use feedback", Resources, Conservation and Recycling, vol. 103, pp. 29-46, 2015. Available: 10.1016/j.resconrec.2015.05.008.
+7. A. Rizzoli, A. Castelletti, P. Fraternali and J. Novak, "Demo Abstract: SmartH2O, demonstrating the impact of gamification technologies for saving water", Computer Science - Research and Development, vol. 33, no. 1-2, pp. 275-276, 2017. Available: 10.1007/s00450-017-0380-5 [Accessed 10 September 2020].
