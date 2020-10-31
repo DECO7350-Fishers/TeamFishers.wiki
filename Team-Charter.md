@@ -5,6 +5,7 @@
 * Qing Deng
 * Shun Li
 
+![Team](https://github.com/DECO7350-Fishers/TeamFishers/blob/master/Images/IMG_20201021_173844.jpg)
 
 ### Team Duties and Roles
 
