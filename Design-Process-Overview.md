@@ -72,4 +72,4 @@ Based on the user requirements and the conceptual model generated accordingly, w
 
 ***
 # High Fidelity Prototype 
-[High Fidelity Prototype](https://github.com/DECO7350-Fishers/TeamFishers/wiki/High-Fidelity-Prototype)
+[High Fidelity Prototype](https://xd.adobe.com/view/af7c1328-f30d-44a9-b9db-7995c08dfbf9-fa2f/)
